@@ -57,7 +57,7 @@ Ao incluir, digite o nome de um parâmetro que já exista no `SX6`. A descriçã
 
 ## Ambiente
 
-Release testada: [PREENCHER]
+Release testada: 12.1.2510
 
 ## Encoding
 
